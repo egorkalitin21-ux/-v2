@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w2_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_squircle">
+
+    <ImageView
+        android:id="@+id/w2_glow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/w2_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ПОНЕДЕЛЬНИК"
+            android:textColor="#3482FF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/w2_subj"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:maxLines="2"
+            android:text="Алгебра"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/w2_prog"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginBottom="7dp"
+            android:max="1000"
+            android:progress="500"
+            android:progressDrawable="@drawable/prog_bar" />
+
+        <TextView
+            android:id="@+id/w2_timer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Звонок: 14 мин • Каб. 305"
+            android:textColor="#D1D1D6"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

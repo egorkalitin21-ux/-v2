@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row_box"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="3.5dp"
+    android:background="@drawable/bg_glass_row"
+    android:orientation="horizontal"
+    android:paddingLeft="10dp"
+    android:paddingTop="5.5dp"
+    android:paddingRight="10dp"
+    android:paddingBottom="5.5dp">
+
+    <TextView
+        android:id="@+id/row_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="1. Алгебра"
+        android:textColor="#FFFFFF"
+        android:textSize="12.5sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/row_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="08:30–09:15"
+        android:textColor="#AEAEB2"
+        android:textSize="11sp" />
+</LinearLayout>
